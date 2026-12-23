@@ -84,7 +84,7 @@ export function App() {
       <main>
         <div className="intro">
           <h1>Charles Chi <span>AI Native Builder</span></h1>
-          <p>探索 AI 的可能性，也做一些自己喜欢的小产品。</p>
+          <p>用 AI 解决小问题，也做一些自己想用的工具。</p>
         </div>
         <section aria-labelledby="featured">
           <h2 id="featured">精选作品</h2>
